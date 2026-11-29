@@ -16,6 +16,7 @@ This repository includes my daily practice codes.
 
 ### 🔗 Data Structures
 *   Linked List
+*   Stack (Includes Infix to Postfix Conversion & Evaluation)
 
 ## 🚀 How to Run
 You can compile any `.cpp` file using a C++ compiler (like GCC):
